@@ -1,0 +1,12 @@
+# Credenciales locales: NUNCA subir a Git
+config.properties
+
+# Base de datos SQLite generada en ejecución
+*.db
+
+# IntelliJ / compilación
+.idea/
+out/
+*.iml
+*.class
+.DS_Store

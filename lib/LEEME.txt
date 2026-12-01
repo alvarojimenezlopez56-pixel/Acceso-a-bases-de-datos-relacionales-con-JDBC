@@ -1,0 +1,9 @@
+Drivers JDBC utilizados en el proyecto Taller Mecánico (RA2):
+
+  - SQLite (gestor elegido): sqlite-jdbc-3.53.4.0.jar (org.xerial:sqlite-jdbc)
+    Descarga oficial: https://mvnrepository.com/artifact/org.xerial/sqlite-jdbc
+  - Dependencia de registro SLF4J para sqlite-jdbc: slf4j-api-2.0.17.jar (org.slf4j:slf4j-api)
+  - Opcional para MariaDB: mariadb-java-client-3.5.10.jar (org.mariadb.jdbc:mariadb-java-client)
+    Descarga oficial: https://central.sonatype.com/artifact/org.mariadb.jdbc/mariadb-java-client
+
+En IntelliJ IDEA: File -> Project Structure -> Modules -> Dependencies -> + -> JARs or Directories... -> selecciona los .jar de lib/.
