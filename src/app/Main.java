@@ -21,7 +21,7 @@ import java.util.Optional;
 import java.util.Scanner;
 
 /**
- * Menú principal de demostración del proyecto Taller Mecánico PuntoJS (RA2 - Acceso a Datos).
+ * Menú principal de demostración del proyecto Taller Mecánico (RA2 - Acceso a Datos).
  * <p>Esta clase no contiene ni una sola línea de SQL: toda la persistencia se delega en los DAO.</p>
  */
 public class Main {
@@ -63,7 +63,7 @@ public class Main {
 
     private static void mostrarMenu() {
         System.out.println();
-        System.out.println("===== TALLER MECÁNICO PUNTOJS - RA2 JDBC =====");
+        System.out.println("===== TALLER MECÁNICO - RA2 JDBC =====");
         System.out.println("Alumno: Álvaro Jiménez López | IES Antonio Gala");
         System.out.println("1. Probar la conexión y fallo controlado         (criterio d)");
         System.out.println("2. Crear esquema y datos iniciales               (criterio e)");

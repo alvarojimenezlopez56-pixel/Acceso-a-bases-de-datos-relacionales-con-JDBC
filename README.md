@@ -1,6 +1,6 @@
 # Acceso a Datos · RA2 · Álvaro Jiménez López
 
-**Temática:** Taller Mecánico (PuntoJS)  
+**Temática:** Taller Mecánico  
 **Entorno:** JDK 25 / 26 · IntelliJ IDEA 2026.2 · SQLite 3.53.4 (embebido) / MariaDB 12.3 (cliente-servidor) · Driver `sqlite-jdbc 3.53.4.0`
 
 ---
@@ -83,7 +83,7 @@ Al usar **SQLite**, la base de datos se crea instantáneamente como un simple ar
 
 ## c) Conector idóneo
 
-Para la aplicación del **Taller Mecánico PuntoJS** se ha elegido el conector **SQLite (`sqlite-jdbc-3.53.4.0.jar`)** acompañado de **`slf4j-api-2.0.17.jar`**, descargados desde la fuente oficial **Maven Central** (`org.xerial:sqlite-jdbc:3.53.4.0`). Se trata de una aplicación de escritorio orientada al puesto único de recepción de un taller pequeño/mediano, donde no hay concurrencia masiva de escrituras ni necesidad de procedimientos almacenados en servidor; por ello, un gestor embebido de configuración cero que almacena órdenes y mecánicos en un único fichero portable `.db` resulta la opción más idónea, rápida y fácil de mantener.
+Para la aplicación de gestión del **Taller Mecánico** se ha elegido el conector **SQLite (`sqlite-jdbc-3.53.4.0.jar`)** acompañado de **`slf4j-api-2.0.17.jar`**, descargados desde la fuente oficial **Maven Central** (`org.xerial:sqlite-jdbc:3.53.4.0`). Se trata de una aplicación de escritorio orientada al puesto único de recepción de un taller pequeño/mediano, donde no hay concurrencia masiva de escrituras ni necesidad de procedimientos almacenados en servidor; por ello, un gestor embebido de configuración cero que almacena órdenes y mecánicos en un único fichero portable `.db` resulta la opción más idónea, rápida y fácil de mantener.
 
 ![Driver vinculado en IDE](evidencias/AD-2.c_ide_jar.png)
 

@@ -1,4 +1,4 @@
--- Datos iniciales de prueba para el Taller Mecánico PuntoJS (válidos para SQLite y MariaDB).
+-- Datos iniciales de prueba para el Taller Mecánico (válidos para SQLite y MariaDB).
 -- Ejecutar después de crear el esquema.
 
 INSERT INTO mecanicos (nombre, especialidad, telefono, reparaciones_completadas) VALUES ('Antonio Ruiz', 'Motor y Distribución', '611223344', 1);
