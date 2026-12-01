@@ -15,7 +15,7 @@
 | **Temática elegida** | **Gestión de Mecánicos y Reparaciones en Taller Mecánico** |
 | **Módulo profesional** | 0486 · Acceso a Datos (Resultado de Aprendizaje 2 - JDBC) |
 | **Gestor elegido y driver** | SQLite `3.53.4` · Driver `sqlite-jdbc-3.53.4.0.jar` (con `slf4j-api-2.0.17.jar`) |
-| **URL del repositorio** | *(Pendiente de vincular el repositorio público RA2 en GitHub)* |
+| **URL del repositorio** | [GitHub - Acceso a bases de datos relacionales con JDBC](https://github.com/alvarojimenezlopez56-pixel/Acceso-a-bases-de-datos-relacionales-con-JDBC.git) |
 
 ---
 
